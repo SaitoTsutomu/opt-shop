@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" href="data:," />
+    <title>出店計画パズル</title>
+    <script type="module" src="/src/main.ts"></script>
+  </head>
+  <body>
+    <header>
+      <h1>出店計画パズル</h1>
+      <form id="problem-form">
+        <label>難易度 <select id="level"></select></label>
+        <label>メニュー数 <select id="menus"></select></label>
+        <label>シード <input id="seed" type="number" min="0" max="999999" step="1" required /></label>
+        <button type="submit">この問題を開く</button>
+        <button type="button" id="random">ランダム</button>
+      </form>
+    </header>
+    <main>
+      <div id="map"></div>
+      <aside id="panel"></aside>
+    </main>
+  </body>
+</html>
